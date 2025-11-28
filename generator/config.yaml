@@ -1,0 +1,11 @@
+generatorName: go
+inputSpec: /config/openapi.json
+outputDir: /generated
+
+gitUserId: arthurbdiniz
+gitRepoId: go-n8n
+
+additionalProperties:
+  packageName: n8n
+  packageVersion: 0.1.0
+  goImportAlias: n8n
